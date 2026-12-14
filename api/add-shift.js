@@ -2,7 +2,7 @@ const BIN_ID = '6af60405ffd5d16053bcdf7b';
 const BIN_URL = `https://api.jsonbin.io/v3/b/${BIN_ID}`;
 const MASTER_KEY = '$2a$10$NvHuTPTAlpvfeND2uD55EO17n4ieXNTLgnFAuoCbiF3gDbjuSJ70q';
 
-export default async function handler(req, res) {
+module.exports = async function handler(req, res) {
   res.setHeader('Access-Control-Allow-Origin', '*');
   res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS');
   res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
