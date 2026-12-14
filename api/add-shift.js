@@ -33,7 +33,7 @@ module.exports = async function handler(req, res) {
 
     const getRes = await fetch(`${BIN_URL}/latest`, {
       headers: {
-        'X-Master-Key': $2a$10$NvHuTPTAlpvfeND2uD55EO17n4ieXNTLgnFAuoCbiF3gDbjuSJ70q
+        'X-Master-Key': MASTER_KEY
       }
     });
 
@@ -73,7 +73,7 @@ module.exports = async function handler(req, res) {
       method: 'PUT',
       headers: {
         'Content-Type': 'application/json',
-        'X-Master-Key': $2a$10$NvHuTPTAlpvfeND2uD55EO17n4ieXNTLgnFAuoCbiF3gDbjuSJ70q
+        'X-Master-Key': MASTER_KEY
       },
       body: JSON.stringify(record)
     });
@@ -86,5 +86,4 @@ module.exports = async function handler(req, res) {
   } catch (err) {
     return res.status(500).json({ error: err.message || 'Server error' });
   }
-}
-```[cite: 7]
+};
