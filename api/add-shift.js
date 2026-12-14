@@ -33,7 +33,7 @@ export default async function handler(req, res) {
 
     const getRes = await fetch(`${BIN_URL}/latest`, {
       headers: {
-        'X-Master-Key': MASTER_KEY
+        'X-Master-Key': $2a$10$NvHuTPTAlpvfeND2uD55EO17n4ieXNTLgnFAuoCbiF3gDbjuSJ70q
       }
     });
 
@@ -73,7 +73,7 @@ export default async function handler(req, res) {
       method: 'PUT',
       headers: {
         'Content-Type': 'application/json',
-        'X-Master-Key': MASTER_KEY
+        'X-Master-Key': $2a$10$NvHuTPTAlpvfeND2uD55EO17n4ieXNTLgnFAuoCbiF3gDbjuSJ70q
       },
       body: JSON.stringify(record)
     });
